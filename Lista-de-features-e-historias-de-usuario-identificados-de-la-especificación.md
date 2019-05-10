@@ -1,9 +1,10 @@
-* Crear una matriz de juegos
-* Creación de los gladiadores
-* Servidor Rest Api
-* Creación de torretas
-* Movimiento de los gladiadores
-* Dispara de las torretas
-* Modificación genética de los gladiadores
-* Modificación genética de las torretas
-* Pathfinding
+* Crear una matriz de juegos (Steven)
+* Creación de los gladiadores (Viviana)
+* Servidor Rest Api (Steven)
+* Creación de torretas (Ignacio)
+* Movimiento de los gladiadores (Keysi)
+* Dispara de las torretas (Ignacio)
+* Modificación genética de los gladiadores (Viviana)
+* Modificación genética de las torretas (Ignacio)
+* Pathfinding (Viviana)
+* Muerte y verificación de los gladiadores (Viviana)
