@@ -1,0 +1,2 @@
+Tower Defense es un juego donde los gladiadores son manejados por el servidor y ellos se mueven con el objetivo de cruzar un laberinto creado por el usuario. El usuario para crear el laberinto tiene disponibles una cantidad limitada de torres, las mismas son las que generan daño a los gladiadores que van hasta el coliseo.
+El objetivo del usuario es que lleguen la menor cantidad de gladiadores hasta el final.
